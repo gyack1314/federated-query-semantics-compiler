@@ -1,0 +1,9 @@
+{
+  "files": {
+    "data.json": "8f077dfe5ea8387e7a33c4e90da6712d452d2b53b30f55b16bbc2dafd6d0a817",
+    "episodes.json": "94244a9d97abc79f7eb57879eab185dbdbdaaee54e69ac6848acb27b1b742d12",
+    "queries/conflict.fq": "37b912e6bba3a1c030d99bb54bf993838ae4403c18559cbfa6c6a71b66ee651c",
+    "queries/oxygen.fq": "68d23885e81b3cbe7cca62875161a68ff88b9e7bea55f68cf12d0f238be0865c",
+    "stations.json": "1e9ad50512b28e616187a31caa7136584e31a0d9b5f3670c8ea4230ef1f979aa"
+  }
+}

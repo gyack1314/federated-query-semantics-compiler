@@ -1,0 +1,35 @@
+{
+  "west": {
+    "missing": "native",
+    "exact": "case_sensitive",
+    "release": {
+      "id": "token",
+      "note": "none",
+      "oxygen": "aggregate"
+    },
+    "min_distinct": 3,
+    "profile": "west-1",
+    "semijoin_from_public_catalog": true
+  },
+  "east": {
+    "missing": "null_only",
+    "exact": "casefold",
+    "release": {
+      "id": "token",
+      "raw_note": "none",
+      "oxygen": "aggregate"
+    },
+    "min_distinct": 3,
+    "profile": "east-1"
+  },
+  "catalog": {
+    "release": {
+      "id": "token",
+      "sector": "raw"
+    },
+    "site_projection": [
+      "id",
+      "sector"
+    ]
+  }
+}

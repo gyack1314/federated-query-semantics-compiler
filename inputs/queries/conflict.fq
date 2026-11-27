@@ -1,0 +1,4 @@
+from east.sample as e join catalog.device as d on e.id = d.id
+where exact(e.raw_note, "ref-a")
+group by d.sector
+emit mean(e.oxygen), count_distinct(e.id)

@@ -1,0 +1,72 @@
+{
+  "west": [
+    {
+      "id": "s1",
+      "oxygen": 8
+    },
+    {
+      "id": "s2",
+      "oxygen": 6,
+      "note": "ref-a"
+    },
+    {
+      "id": "s2",
+      "oxygen": 6,
+      "note": "ref-a",
+      "row": "duplicate-export-row"
+    },
+    {
+      "id": "s3",
+      "oxygen": 7,
+      "note": "ref-a"
+    },
+    {
+      "id": "s4",
+      "oxygen": 6,
+      "note": null
+    },
+    {
+      "id": "s5",
+      "oxygen": 6,
+      "note": ""
+    }
+  ],
+  "east": [
+    {
+      "id": "s1",
+      "raw_note": "Ref-A",
+      "oxygen": 5
+    },
+    {
+      "id": "s3",
+      "raw_note": "ref-a",
+      "oxygen": 7
+    },
+    {
+      "id": "s5",
+      "oxygen": 6
+    }
+  ],
+  "catalog": [
+    {
+      "id": "s1",
+      "sector": "r"
+    },
+    {
+      "id": "s2",
+      "sector": "r"
+    },
+    {
+      "id": "s3",
+      "sector": "r"
+    },
+    {
+      "id": "s4",
+      "sector": "r"
+    },
+    {
+      "id": "s5",
+      "sector": "b"
+    }
+  ]
+}

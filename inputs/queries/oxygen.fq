@@ -1,0 +1,5 @@
+param tag: Label
+from west.sample as w join catalog.device as d on w.id = d.id
+where w.note is missing or exact(w.note, tag)
+group by d.sector
+emit mean(w.oxygen), count_distinct(w.id)
